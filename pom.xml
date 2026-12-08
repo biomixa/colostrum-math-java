@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 https://maven.apache.org/xsd/maven-4.0.0.xsd">
+  <modelVersion>4.0.0</modelVersion>
+  <groupId>io.github.biomixa</groupId>
+  <artifactId>colostrum-math</artifactId>
+  <version>1.0.0</version>
+  <packaging>jar</packaging>
+  <name>colostrum-math</name>
+  <description>Dependency-free label math for colostrum and other powder supplements: servings and days per jar, IgG per serving, cost per serving and per gram of IgG.</description>
+  <url>https://biomixa.com/</url>
+  <licenses>
+    <license>
+      <name>MIT License</name>
+      <url>https://opensource.org/licenses/MIT</url>
+    </license>
+  </licenses>
+  <developers>
+    <developer>
+      <id>biomixa</id>
+      <name>BIOMIXA</name>
+      <email>biomixastore@gmail.com</email>
+      <organization>BIOMIXA</organization>
+      <organizationUrl>https://biomixa.com/</organizationUrl>
+    </developer>
+  </developers>
+  <scm>
+    <connection>scm:git:git://github.com/biomixa/colostrum-math-java.git</connection>
+    <developerConnection>scm:git:ssh://github.com/biomixa/colostrum-math-java.git</developerConnection>
+    <url>https://github.com/biomixa/colostrum-math-java</url>
+  </scm>
+  <properties>
+    <maven.compiler.source>1.8</maven.compiler.source>
+    <maven.compiler.target>1.8</maven.compiler.target>
+    <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
+  </properties>
+</project>
